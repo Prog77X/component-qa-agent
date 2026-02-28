@@ -1,0 +1,29 @@
+{
+  "name": "component-qa-agent",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "ingest": "tsx scripts/ingest.ts"
+  },
+  "dependencies": {
+    "@chroma-core/default-embed": "^0.1.9",
+    "@langchain/community": "^0.3.22",
+    "@langchain/core": "^0.3.28",
+    "@langchain/openai": "^0.3.17",
+    "chromadb": "^3.0.10",
+    "langchain": "^0.3.14",
+    "next": "14.2.21",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.14",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

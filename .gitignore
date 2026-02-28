@@ -1,0 +1,35 @@
+# dependencies
+node_modules
+.pnp
+.pnp.js
+
+# env
+.env
+.env.local
+.env.*.local
+
+# next
+.next
+out
+
+# build
+dist
+build
+
+# Chroma 持久化数据目录
+chroma_data
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
